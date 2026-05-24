@@ -11,8 +11,8 @@ app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///data.db"
 app.config["MAIL_SERVER"] = "smtp.gmail.com"
 app.config["MAIL_PORT"] = 465
 app.config["MAIL_USE_SSL"] = True
-app.config["MAIL_USERNAME"] = "rohitshbx@gmail.com"
-app.config["MAIL_PASSWORD"] = "dxncgjpwezbspmri"
+app.config["MAIL_USERNAME"] = "your_emailid"
+app.config["MAIL_PASSWORD"] = "generate_password"
 
 db = SQLAlchemy(app)
 
